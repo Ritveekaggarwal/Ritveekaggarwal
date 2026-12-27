@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Ritveek Aggarwal — building across code, cloud, data and AI</title>
+  <desc id="desc">An isometric laptop sits among connected data and cloud nodes on a dark blue technical grid.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1021"/><stop offset="1" stop-color="#152a41"/></linearGradient>
+    <linearGradient id="screen" x2="1" y2="1"><stop stop-color="#1c3856"/><stop offset="1" stop-color="#0c162c"/></linearGradient>
+    <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#6ee7d2"/><stop offset="1" stop-color="#6e9bff"/></linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#6f8aa8" stroke-opacity=".12"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+  <circle cx="990" cy="120" r="112" fill="#3376bb" opacity=".14" filter="url(#glow)"/>
+  <circle cx="730" cy="275" r="90" fill="#3bd5c3" opacity=".1" filter="url(#glow)"/>
+  <g fill="#8eb1d0" opacity=".55"><circle cx="46" cy="50" r="2"/><circle cx="80" cy="50" r="2"/><circle cx="114" cy="50" r="2"/><circle cx="1140" cy="305" r="2"/><circle cx="1106" cy="305" r="2"/><circle cx="1072" cy="305" r="2"/></g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="72" y="108" fill="#6ee7d2" font-size="16" letter-spacing="4" font-weight="700">HELLO, WORLD / 01</text>
+    <text x="70" y="173" fill="#f5f9ff" font-size="52" font-weight="700">Ritveek Aggarwal</text>
+    <text x="72" y="215" fill="#bbd0e7" font-size="21">Computer Science · Full Stack · Applied AI</text>
+    <path d="M72 243H506" stroke="url(#edge)" stroke-width="2" opacity=".8"/>
+    <text x="72" y="278" fill="#7e9ab7" font-size="15" letter-spacing="2">BUILD  /  LEARN  /  SHIP</text>
+  </g>
+  <!-- Isometric laptop and connected systems, drawn as vector geometry. -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M688 224L885 106L1086 222L891 338Z" fill="#070d1b" opacity=".42"/>
+    <path d="M697 213L889 101L1083 212L889 325Z" fill="#263f5b" stroke="#5b8fad" stroke-width="2"/>
+    <path d="M697 213L889 325L889 339L697 226Z" fill="#12233b" stroke="#5b8fad"/>
+    <path d="M889 325L1083 212L1083 225L889 339Z" fill="#172e48" stroke="#5b8fad"/>
+    <path d="M765 157L890 86L1017 159L891 232Z" fill="#0b1427" stroke="#6ee7d2" stroke-width="3"/>
+    <path d="M777 157L890 93L1005 159L891 224Z" fill="url(#screen)"/>
+    <path d="M778 157L891 223" stroke="#456a8f" opacity=".5"/>
+    <path d="M891 223L1005 159" stroke="#456a8f" opacity=".5"/>
+    <path d="M810 157L858 129M822 174L892 133M846 182L921 139" stroke="#68dfcf" stroke-width="5" opacity=".85"/>
+    <path d="M891 193L965 150" stroke="#f3bf77" stroke-width="5" opacity=".9"/>
+    <path d="M767 211L889 280L1013 210" fill="none" stroke="#5f8dad" stroke-width="2" opacity=".65"/>
+    <path d="M809 235L889 281L971 234M830 247L888 281L950 247" fill="none" stroke="#6b95b6" stroke-width="2" opacity=".55"/>
+    <path d="M864 296L889 310L914 296" fill="none" stroke="#72decf" stroke-width="3"/>
+    <path d="M694 123L742 96L790 123L742 151Z" fill="#25445e" stroke="#6ee7d2" stroke-width="2"/>
+    <path d="M694 123V158L742 185V151M790 123V158L742 185" fill="#152f48" stroke="#6ee7d2" stroke-width="2"/>
+    <path d="M742 151V185" stroke="#6ee7d2" stroke-width="2"/>
+    <path d="M1037 78L1072 58L1108 79L1072 100Z" fill="#2d4c65" stroke="#83a9ff" stroke-width="2"/>
+    <path d="M1037 78V107L1072 127V100M1108 79V107L1072 127" fill="#1b3550" stroke="#83a9ff" stroke-width="2"/>
+    <path d="M742 185V207L784 231M1072 127V154L1024 181" fill="none" stroke="#70a9bf" stroke-width="2" stroke-dasharray="5 6"/>
+    <circle cx="742" cy="207" r="5" fill="#6ee7d2"/><circle cx="1072" cy="154" r="5" fill="#83a9ff"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2"><text x="683" y="82" fill="#78e7d5">DATA</text><text x="1040" y="46" fill="#96b4ff">CLOUD</text><text x="1030" y="280" fill="#89abc9">AI</text></g>
+</svg>
