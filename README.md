@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg" alt="Ritveek's sci-fi developer banner with Claude, GPT and Antigravity mascots perched around the frame" width="100%" />
+  <img src="assets/hero.svg?v=2" alt="Ritveek's sci-fi developer banner with Claude, GPT and Antigravity mascots perched around the frame" width="100%" />
 
   # Ritveek Aggarwal
 
@@ -16,7 +16,7 @@ I build full-stack products and applied AI features, connecting interfaces, APIs
 
 ### Tech stack
 
-<img src="assets/skills.svg" alt="Technology icon grid for AI, languages, frontend, backend, databases, cloud and developer tools" width="100%" />
+<img src="assets/skills.svg?v=2" alt="Technology icon grid for AI, languages, frontend, backend, databases, cloud and developer tools" width="100%" />
 
 ### Featured builds
 
@@ -29,11 +29,11 @@ I build full-stack products and applied AI features, connecting interfaces, APIs
 
 ### GitHub activity
 
-<img src="assets/stats.svg" alt="GitHub stats cards for public repositories, public contributions and featured projects" width="100%" />
+<img src="assets/stats.svg?v=2" alt="GitHub stats cards for public repositories, public contributions and featured projects" width="100%" />
 
 ### Contribution snake
 
-<a href="https://github.com/Ritveekaggarwal?tab=overview"><img src="assets/github-snake.svg" alt="Animated snake eating the cells in Ritveek's GitHub contribution graph" width="100%" /></a>
+<a href="https://github.com/Ritveekaggarwal?tab=overview"><img src="assets/github-snake.svg?v=2" alt="Animated snake eating the cells in Ritveek's GitHub contribution graph" width="100%" /></a>
 
 <sub>The snake follows the public GitHub contribution grid. Updated weekly.</sub>
 
