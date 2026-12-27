@@ -3,20 +3,22 @@
 
   # Ritveek Aggarwal
 
-  **CSE @ Thapar (2023–2027) · Full-stack systems · Applied AI**
+  **CSE @ Thapar · Full-stack engineering + applied AI**
 
   <a href="https://portfolio-ritveek-aggarwals-projects.vercel.app/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/ritveek-aggarwal">LinkedIn</a> ·
   <a href="mailto:agggarwalritveek@gmail.com">Email</a>
 </div>
 
-### 01 / Systems online
+### 01 / AI lab
 
-<img src="assets/skills.svg" alt="Skill icons for C++, Python, JavaScript, TypeScript, React, Next.js, Node.js, FastAPI, MongoDB, PostgreSQL, Azure and Git" width="100%" />
+<img src="assets/ai-lab.svg" alt="AI tools Claude, GPT and Antigravity, plus computer vision, deep learning, generative AI and YOLO focus areas" width="100%" />
 
-**Also work with:** Java · SQL · Express · Tailwind CSS · MySQL · computer vision · deep learning · generative AI
+### 02 / Full-stack toolkit
 
-### 02 / Selected builds
+<img src="assets/skills.svg" alt="Technology icon grid for languages, frontend, backend, databases, cloud and developer tools" width="100%" />
+
+### 03 / Selected builds
 
 | Project | Signal |
 | --- | --- |
@@ -25,7 +27,7 @@
 | **[VReality](https://github.com/Ritveekaggarwal/VRreality)** · [demo](https://v-rreality-1.vercel.app/) | Immersive learning with AI-assisted roadmaps · React / Node.js / FastAPI |
 | **[Portfolio](https://github.com/Ritveekaggarwal/Portfolio)** · [site](https://portfolio-ritveek-aggarwals-projects.vercel.app/) | Editable full-stack portfolio and passkey admin · React / Express / MongoDB |
 
-### 03 / Contribution skyline
+### 04 / Contribution skyline
 
 <a href="https://github.com/Ritveekaggarwal?tab=overview"><img src="assets/contributions-3d.svg" alt="Isometric chart of the last year of public GitHub contribution levels, with a total and snapshot date" width="100%" /></a>
 
