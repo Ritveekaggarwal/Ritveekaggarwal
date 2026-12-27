@@ -27,9 +27,9 @@
 
 ### 03 / Contribution skyline
 
-<a href="https://github.com/Ritveekaggarwal?tab=overview"><img src="assets/contributions-3d.svg" alt="Isometric chart of the last year of GitHub contribution levels, with a total and snapshot date" width="100%" /></a>
+<a href="https://github.com/Ritveekaggarwal?tab=overview"><img src="assets/contributions-3d.svg" alt="Isometric chart of the last year of public GitHub contribution levels, with a total and snapshot date" width="100%" /></a>
 
-<sub>Each tower is one day; height follows GitHub's contribution level. Updated weekly from the public contribution calendar.</sub>
+<sub>Each tower is one day of public activity; height follows GitHub's contribution level. Updated weekly.</sub>
 
 <div align="center">
   <b>Building from interface to infrastructure.</b><br />

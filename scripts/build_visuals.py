@@ -126,11 +126,11 @@ def contributions() -> None:
     last = date.fromisoformat(max(days))
     total = sum(counts.values())
     parts = [
-        panel_start(340, "GitHub contribution skyline", f"Isometric chart of {len(days)} days ending {last.isoformat()} with {total} contributions."),
+        panel_start(340, "Public GitHub contribution skyline", f"Isometric chart of {len(days)} days ending {last.isoformat()} with {total} public contributions."),
         '<text x="35" y="49" fill="#6ee7d2" font-family="Arial,sans-serif" '
         'font-size="19" font-weight="700" letter-spacing="4">CONTRIBUTION SKYLINE / 03</text>',
         f'<text x="35" y="81" fill="#edf7ff" font-family="Arial,sans-serif" font-size="20">'
-        f'{total} contributions · {first.isoformat()} → {last.isoformat()}</text>',
+        f'{total} public contributions · {first.isoformat()} → {last.isoformat()}</text>',
         '<path d="M35 95H1165" stroke="#41687c" stroke-width="2"/>',
     ]
     colors = {
