@@ -31,11 +31,11 @@ I build full-stack products and applied AI features, connecting interfaces, APIs
 
 <img src="assets/stats.svg" alt="GitHub stats cards for public repositories, public contributions and featured projects" width="100%" />
 
-### Contribution activity
+### Contribution snake
 
-<a href="https://github.com/Ritveekaggarwal?tab=overview"><img src="assets/contributions-3d.svg" alt="Isometric chart of the last year of public GitHub contribution levels, with a total and snapshot date" width="100%" /></a>
+<a href="https://github.com/Ritveekaggarwal?tab=overview"><img src="assets/github-snake.svg" alt="Animated snake eating the cells in Ritveek's GitHub contribution graph" width="100%" /></a>
 
-<sub>Each tower is one day of public activity; height follows GitHub's contribution level. Updated weekly.</sub>
+<sub>The snake follows the public GitHub contribution grid. Updated weekly.</sub>
 
 <div align="center">
   <b>Building from interface to infrastructure.</b><br />
