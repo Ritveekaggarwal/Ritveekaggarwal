@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg?v=2" alt="Ritveek's sci-fi developer banner with Claude, GPT and Antigravity mascots perched around the frame" width="100%" />
+  <img src="assets/hero-mascots.svg" alt="Ritveek's sci-fi developer banner with Claude, GPT and Antigravity mascots perched around the frame" width="100%" />
 
   # Ritveek Aggarwal
 
@@ -16,7 +16,7 @@ I build full-stack products and applied AI features, connecting interfaces, APIs
 
 ### Tech stack
 
-<img src="assets/skills.svg?v=2" alt="Technology icon grid for AI, languages, frontend, backend, databases, cloud and developer tools" width="100%" />
+<img src="assets/skills-ai-fullstack.svg" alt="Technology icon grid for AI, languages, frontend, backend, databases, cloud and developer tools" width="100%" />
 
 ### Featured builds
 

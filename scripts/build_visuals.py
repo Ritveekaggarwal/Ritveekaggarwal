@@ -91,7 +91,7 @@ def skills() -> None:
             ]
         )
     parts.append('</svg>')
-    write_svg("skills.svg", "".join(parts))
+    write_svg("skills-ai-fullstack.svg", "".join(parts))
 
 
 class CalendarParser(HTMLParser):
