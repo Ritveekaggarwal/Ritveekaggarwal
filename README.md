@@ -31,16 +31,7 @@
 
 <sub>Each tower is one day; height follows GitHub's contribution level. Updated weekly from the public contribution calendar.</sub>
 
-### 04 / Field notes
-
-- **Xebia IT Architects** · Frontend Developer Intern, Jun–Jul 2026 — React/Tailwind and REST API integration for an LMS.
-- **VREALITY research** · Co-author of an adaptive learning paper accepted at CINS 2026.
-- **SunShare** · Computer vision for solar-panel maintenance alerts.
-- **Microsoft Learn** · Training in Azure administration, Azure SQL, Microsoft 365/AI administration and Copilot.
-- **Backslash Computing Society, TIET** · Management team and campus event coordination.
-
 <div align="center">
   <b>Building from interface to infrastructure.</b><br />
-  <a href="https://portfolio-ritveek-aggarwals-projects.vercel.app/portfolio">Résumé</a> ·
   <a href="mailto:agggarwalritveek@gmail.com">Let's connect</a>
 </div>
