@@ -48,9 +48,13 @@ Location       →  Haryana, India
 - **Co-author, VREALITY research paper** · CINS 2026 — Worked on an adaptive virtual learning system using gaze intelligence and temporal adaptivity. The paper was accepted at the International Conference on Computational Intelligence and Network Systems.
 - **Management Team, Backslash Computing Society (TIET)** — Coordinated vendor outreach and event logistics for campus technology events.
 
+### Training
+
+Microsoft Learn coursework in Azure administration, Azure SQL database solutions, Microsoft 365 and AI administration, and Copilot immersion (2026).
+
 ### Beyond these repos
 
-I have also worked on **SunShare**, a solar-panel monitoring project that uses computer vision to detect dust and foreign objects and deliver maintenance alerts. My résumé includes further details on training, certifications, and this work; [view it through my portfolio](https://portfolio-ritveek-aggarwals-projects.vercel.app/portfolio).
+I have also worked on **SunShare**, a solar-panel monitoring project that uses computer vision to detect dust and foreign objects and deliver maintenance alerts. [View my résumé through my portfolio](https://portfolio-ritveek-aggarwals-projects.vercel.app/portfolio) for more detail.
 
 ---
 
