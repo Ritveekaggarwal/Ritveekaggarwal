@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg" alt="Isometric code, cloud, data and AI workstation" width="100%" />
+  <img src="assets/hero.svg" alt="Ritveek's sci-fi developer banner with Claude, GPT and Antigravity mascots perched around the frame" width="100%" />
 
   # Ritveek Aggarwal
 
@@ -10,15 +10,15 @@
   <a href="mailto:agggarwalritveek@gmail.com">Email</a>
 </div>
 
-### 01 / AI lab
+### About me
 
-<img src="assets/ai-lab.svg" alt="AI tools Claude, GPT and Antigravity, plus computer vision, deep learning, generative AI and YOLO focus areas" width="100%" />
+I build full-stack products and applied AI features, connecting interfaces, APIs, data and deployment. My projects cover DNS infrastructure, fundraising, immersive learning and computer vision.
 
-### 02 / Full-stack toolkit
+### Tech stack
 
-<img src="assets/skills.svg" alt="Technology icon grid for languages, frontend, backend, databases, cloud and developer tools" width="100%" />
+<img src="assets/skills.svg" alt="Technology icon grid for AI, languages, frontend, backend, databases, cloud and developer tools" width="100%" />
 
-### 03 / Selected builds
+### Featured builds
 
 | Project | Signal |
 | --- | --- |
@@ -27,7 +27,11 @@
 | **[VReality](https://github.com/Ritveekaggarwal/VRreality)** · [demo](https://v-rreality-1.vercel.app/) | Immersive learning with AI-assisted roadmaps · React / Node.js / FastAPI |
 | **[Portfolio](https://github.com/Ritveekaggarwal/Portfolio)** · [site](https://portfolio-ritveek-aggarwals-projects.vercel.app/) | Editable full-stack portfolio and passkey admin · React / Express / MongoDB |
 
-### 04 / Contribution skyline
+### GitHub activity
+
+<img src="assets/stats.svg" alt="GitHub stats cards for public repositories, public contributions and featured projects" width="100%" />
+
+### Contribution activity
 
 <a href="https://github.com/Ritveekaggarwal?tab=overview"><img src="assets/contributions-3d.svg" alt="Isometric chart of the last year of public GitHub contribution levels, with a total and snapshot date" width="100%" /></a>
 

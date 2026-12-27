@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import html
+import json
 import math
 import re
 from datetime import date
@@ -62,11 +63,14 @@ def skills() -> None:
         ("Git", "G", "#ff9b81"),
         ("Postman", "PM", "#ffad73"),
         ("Swagger", "SW", "#a3e685"),
+        ("Computer vision", "CV", "#89e8df"),
+        ("Deep learning", "DL", "#b2b8ff"),
+        ("Generative AI", "AI", "#f0b695"),
     ]
     parts = [
-        panel_start(690, "Full-stack technology toolkit", "Twenty-one technologies with large separated icons in a science fiction control panel."),
+        panel_start(780, "AI and full-stack technology toolkit", "Twenty-four technologies with large separated icons in a science fiction control panel."),
         '<text x="35" y="45" fill="#6ee7d2" font-family="Arial,sans-serif" '
-        'font-size="19" font-weight="700" letter-spacing="4">FULL-STACK TOOLKIT // 21 MODULES</text>',
+        'font-size="19" font-weight="700" letter-spacing="4">AI + FULL-STACK TOOLKIT // 24 MODULES</text>',
         '<path d="M35 63H1165" stroke="#41687c" stroke-width="2"/>',
     ]
     for index, (label, mark, color) in enumerate(items):
@@ -215,6 +219,45 @@ def calendar() -> tuple[dict[str, int], dict[str, int]]:
     return parser.days, parser.counts
 
 
+def stats() -> None:
+    days, counts = calendar()
+    request = Request(
+        f"https://api.github.com/users/{USER}",
+        headers={"User-Agent": "Ritveekaggarwal-profile-visual/1.0", "Accept": "application/vnd.github+json"},
+    )
+    with urlopen(request, timeout=25) as response:
+        profile = json.load(response)
+    public_repos = int(profile["public_repos"])
+    total = sum(counts.values())
+    last = max(days)
+    cards = [
+        ("PUBLIC REPOS", str(public_repos), "#83b6ff", "code repositories"),
+        ("PUBLIC CONTRIBUTIONS", str(total), "#7af5d8", "last 365 days"),
+        ("FEATURED BUILDS", "04", "#e4afff", "selected projects"),
+    ]
+    parts = [
+        panel_start(240, "GitHub activity cards", f"{public_repos} public repositories, {total} public contributions and four featured builds."),
+        '<text x="35" y="45" fill="#6ee7d2" font-family="Arial,sans-serif" '
+        'font-size="20" font-weight="700" letter-spacing="4">GITHUB SIGNAL // SNAPSHOT</text>',
+    ]
+    for index, (label, value, color, detail) in enumerate(cards):
+        x = 35 + index * 383
+        parts.extend(
+            [
+                f'<rect x="{x}" y="66" width="360" height="138" rx="15" fill="#172d46" stroke="{color}" stroke-width="2"/>',
+                f'<path d="M{x+20} 85h44" stroke="{color}" stroke-width="4"/>',
+                f'<text x="{x+20}" y="114" fill="#b8ccdc" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">{label}</text>',
+                f'<text x="{x+20}" y="173" fill="{color}" font-family="Arial,sans-serif" font-size="56" font-weight="700">{value}</text>',
+                f'<text x="{x+328}" y="177" fill="#9db8c9" text-anchor="end" font-family="Arial,sans-serif" font-size="14">{detail}</text>',
+            ]
+        )
+    parts.append(
+        f'<text x="35" y="228" fill="#8daabf" font-family="Arial,sans-serif" font-size="14">PUBLIC DATA · UPDATED {last}</text>'
+    )
+    parts.append('</svg>')
+    write_svg("stats.svg", "".join(parts))
+
+
 def contributions() -> None:
     days, counts = calendar()
     first = date.fromisoformat(min(days))
@@ -298,14 +341,17 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--skills", action="store_true")
     parser.add_argument("--ai-lab", action="store_true")
+    parser.add_argument("--stats", action="store_true")
     parser.add_argument("--contributions", action="store_true")
     args = parser.parse_args()
-    if not args.skills and not args.ai_lab and not args.contributions:
-        parser.error("choose --skills, --ai-lab and/or --contributions")
+    if not args.skills and not args.ai_lab and not args.stats and not args.contributions:
+        parser.error("choose --skills, --ai-lab, --stats and/or --contributions")
     if args.skills:
         skills()
     if args.ai_lab:
         ai_lab()
+    if args.stats:
+        stats()
     if args.contributions:
         contributions()
 
